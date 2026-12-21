@@ -5,7 +5,7 @@ A user authentication REST API developed using Node.js, Express.js and MongoDB.
 
 ## Features
 - Register new users.
-- Securely encrypt passwords using bcryptjs.
+- Securely hash passwords using bcryptjs.
 - Login with registered credentials.
 - Generate JWT tokens after successful login.
 - Protect routes using JWT authentication middleware.
